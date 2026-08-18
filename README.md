@@ -13,3 +13,6 @@ Rules:
 - Azure/Entra failover to Authentik Local for SSO.
 
 - dc02 backup failed (Try2_)
+
+
+## Ping api2.domain.com and use Local DNS
